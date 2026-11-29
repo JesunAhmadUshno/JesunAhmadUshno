@@ -14,14 +14,14 @@ That is the question under this work. The research spine is evaluation reliabili
 The judge below is the embedding judge from [rag-eval-harness](https://github.com/JesunAhmadUshno/rag-eval-harness). It has graded hundreds of answers and has never been checked against people. You are the check: read the case, then say whether the judge got it right. Your vote is recorded in this repository and the numbers below update within a minute.
 
 <!--PROFILE:JUDGE-->
-**Case 26 of 30** · a new case every day
+**Case 27 of 30** · a new case every day
 
-> **Question:** When is Sky going to introduce UHD broadcasts?<br>
-> **Reference answer:** 2016<br>
-> **System answered:** 2016<br>
+> **Question:** Besides baptism, what shows the future of heaven to Christians?<br>
+> **Reference answer:** Ten Commandments<br>
+> **System answered:** Ten Commandments<br>
 > **The judge said:** **PASS**
 
-Is the judge right? &nbsp; [**Yes, the judge is right**](https://github.com/JesunAhmadUshno/JesunAhmadUshno/issues/new?title=judge%3A%20squad-57096505ed30961900e84085%20agree&body=Press%20%22Submit%20new%20issue%22%20to%20cast%20this%20vote.%20A%20bot%20records%20it%20within%20a%20minute%2C%20replies%20with%20the%20running%20tally%2C%20and%20closes%20the%20issue.) &nbsp;·&nbsp; [**No, the judge is wrong**](https://github.com/JesunAhmadUshno/JesunAhmadUshno/issues/new?title=judge%3A%20squad-57096505ed30961900e84085%20disagree&body=Press%20%22Submit%20new%20issue%22%20to%20cast%20this%20vote.%20A%20bot%20records%20it%20within%20a%20minute%2C%20replies%20with%20the%20running%20tally%2C%20and%20closes%20the%20issue.)
+Is the judge right? &nbsp; [**Yes, the judge is right**](https://github.com/JesunAhmadUshno/JesunAhmadUshno/issues/new?title=judge%3A%20squad-56f8aa749b226e1400dd0da8%20agree&body=Press%20%22Submit%20new%20issue%22%20to%20cast%20this%20vote.%20A%20bot%20records%20it%20within%20a%20minute%2C%20replies%20with%20the%20running%20tally%2C%20and%20closes%20the%20issue.) &nbsp;·&nbsp; [**No, the judge is wrong**](https://github.com/JesunAhmadUshno/JesunAhmadUshno/issues/new?title=judge%3A%20squad-56f8aa749b226e1400dd0da8%20disagree&body=Press%20%22Submit%20new%20issue%22%20to%20cast%20this%20vote.%20A%20bot%20records%20it%20within%20a%20minute%2C%20replies%20with%20the%20running%20tally%2C%20and%20closes%20the%20issue.)
 
 This case so far: 0 agree, 0 disagree.
 
@@ -104,7 +104,7 @@ Every public project, checked every morning: is the live site answering, are the
 | 🟢 [terraform-for-ai-infrastructure](https://github.com/JesunAhmadUshno/terraform-for-ai-infrastructure) | [open](https://jesunahmadushno.github.io/terraform-for-ai-infrastructure/) | 🟢 up | 🟢 8/8 | 2026-11-22 |
 | 🟢 [airflow-reliability-lab](https://github.com/JesunAhmadUshno/airflow-reliability-lab) | [open](https://jesunahmadushno.github.io/airflow-reliability-lab/) | 🟢 up | 🟢 14/14 | 2026-11-23 |
 | 🟢 [data-engineering-scale-lab](https://github.com/JesunAhmadUshno/data-engineering-scale-lab) | [open](https://jesunahmadushno.github.io/data-engineering-scale-lab/) | 🟢 up | 🟢 10/10 | 2026-11-23 |
-| 🟢 [server-and-networking-lab](https://github.com/JesunAhmadUshno/server-and-networking-lab) | [open](https://jesunahmadushno.github.io/server-and-networking-lab/) | 🟢 up | 🟢 9/9 | 2026-11-16 |
+| 🟢 [server-and-networking-lab](https://github.com/JesunAhmadUshno/server-and-networking-lab) | [open](https://jesunahmadushno.github.io/server-and-networking-lab/) | 🟢 up | 🟢 11/11 | 2026-11-16 |
 | 🟢 [cyber-range-lab](https://github.com/JesunAhmadUshno/cyber-range-lab) | [open](https://jesunahmadushno.github.io/cyber-range-lab/) | 🟢 up | 🟢 19/19 | 2026-11-19 |
 | 🟢 [fleet-capstone](https://github.com/JesunAhmadUshno/fleet-capstone) | [open](https://jesunahmadushno.github.io/fleet-capstone/) | 🟢 up | 🟢 18/18 | 2026-11-20 |
 | 🟢 [full-spectrum-portfolio-index](https://github.com/JesunAhmadUshno/full-spectrum-portfolio-index) | [open](https://jesunahmadushno.github.io/full-spectrum-portfolio-index/) | 🟢 up | 🟢 10/10 | 2026-11-17 |
@@ -144,7 +144,7 @@ Every public project, checked every morning: is the live site answering, are the
 | 🟢 [BigFish](https://github.com/JesunAhmadUshno/BigFish) | [open](https://jesunahmadushno.github.io/BigFish/lab/) | 🟢 up | 🟢 14/14 | 2026-11-17 |
 | 🟠 [GitGenie](https://github.com/JesunAhmadUshno/GitGenie) | [open](https://jesunahmadushno.github.io/GitGenie/lab/) | 🟢 up | 🟠 13/15 (Deploy to Kubernetes, Docker Build) | 2026-11-17 |
 | 🟢 [TriDrop](https://github.com/JesunAhmadUshno/TriDrop) | [open](https://jesunahmadushno.github.io/TriDrop/dashboard/) | 🟢 up | 🟢 10/10 | 2026-11-17 |
-| 🟢 [Refract](https://github.com/JesunAhmadUshno/Refract) | [open](https://jesunahmadushno.github.io/Refract/dashboard/) | 🟢 up | 🟢 10/10 | 2026-11-17 |
+| 🟢 [Refract](https://github.com/JesunAhmadUshno/Refract) | [open](https://jesunahmadushno.github.io/Refract/dashboard/) | 🟢 up | 🟢 9/9 | 2026-11-17 |
 | 🟢 [SonicClear-AI-Studio-Grade-Audio-Enhancer](https://github.com/JesunAhmadUshno/SonicClear-AI-Studio-Grade-Audio-Enhancer) | [open](https://jesunahmadushno.github.io/SonicClear-AI-Studio-Grade-Audio-Enhancer/) | 🟢 up | 🟢 15/15 | 2026-11-17 |
 | 🟢 [dingdong-bms](https://github.com/JesunAhmadUshno/dingdong-bms) | [open](https://jesunahmadushno.github.io/dingdong-bms/) | 🟢 up | 🟢 12/12 | 2026-11-17 |
 | 🟢 [SecureStep](https://github.com/JesunAhmadUshno/SecureStep) | [open](https://jesunahmadushno.github.io/SecureStep/) | 🟢 up | 🟢 15/15 | 2026-11-24 |
@@ -255,7 +255,7 @@ Four sole-author preprints, Zenodo, 16 November 2026. The code behind each paper
 
 <sub>
 <!--PROFILE:PROVENANCE-->
-Panels regenerated on 2026-11-28 by the [profile workflow](.github/workflows/profile.yml). Counts, site checks and test status are read from GitHub and the live sites by that workflow, never typed by hand.
+Panels regenerated on 2026-11-29 by the [profile workflow](.github/workflows/profile.yml). Counts, site checks and test status are read from GitHub and the live sites by that workflow, never typed by hand.
 <!--/PROFILE:PROVENANCE-->
 </sub>
 
